@@ -36,6 +36,22 @@ Water Sensor :
 ![Data air](https://github.com/user-attachments/assets/64407183-5bda-4c76-ae27-2c8c36c48751)
 
 ---
+Circuit :
+<img width="827" height="465" alt="image" src="https://github.com/user-attachments/assets/6ae7afe5-0669-4197-b57a-14b4e2e6dae9" />
+
+Electrical Circuit :
+<img width="827" height="585" alt="image" src="https://github.com/user-attachments/assets/f840b71d-8fda-4193-9e5e-6f19d4739776" />
+
+Gerber :
+<img width="645" height="545" alt="image" src="https://github.com/user-attachments/assets/a8d81af0-8e71-4858-9455-c12aa0013caa" />
+
+PCB :
+<img width="827" height="718" alt="image" src="https://github.com/user-attachments/assets/1ee3f1ce-7c6d-4021-991d-337848f3fd20" />
+<img width="827" height="512" alt="image" src="https://github.com/user-attachments/assets/aea29294-1575-491d-b9ca-4f7eb25ebf0b" />
+<img width="827" height="524" alt="image" src="https://github.com/user-attachments/assets/c76a7644-846e-4b79-80ac-7427465d235e" />
+
+
+---
 
 # Description
 
