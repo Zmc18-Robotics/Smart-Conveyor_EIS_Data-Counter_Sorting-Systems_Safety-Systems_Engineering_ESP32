@@ -1,5 +1,5 @@
 # Smart Conveyor ( Counter, Sorter, Safety )
-Smart Conveyor that can sorting items, counting data, and even has safety systems. and this is for my midterm EIS ( EMBEDDED INTELLIGENT SYSTEMS )
+Smart Conveyor that can sorting items, counting data, and even has safety systems. and this is for my midterm EIS ( EMBEDDED INTELLIGENT SYSTEMS ).
 
 ---
 
